@@ -1,0 +1,6 @@
+{
+  "name": "UNHEARD. — The Missing Voices & Evidence Explorer",
+  "description": "NGO Impact Intelligence Dashboard for Udaan Learning Foundation to surface missing programme data, untested assumptions, and field investigation actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
